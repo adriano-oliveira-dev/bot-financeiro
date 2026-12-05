@@ -1,0 +1,16 @@
+**
+!pom.xml
+!services/
+!services/expense-service/
+!services/expense-service/pom.xml
+!services/expense-service/src/
+!services/expense-service/src/**
+!services/whatsapp-service/
+!services/whatsapp-service/pom.xml
+!services/whatsapp-service/src/
+!services/whatsapp-service/src/**
+
+!services/pilot/
+!services/pilot/pom.xml
+!services/pilot/src/
+!services/pilot/src/**
